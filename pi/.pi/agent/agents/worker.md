@@ -1,7 +1,7 @@
 ---
 name: worker
 description: General-purpose implementation agent for substantial delegated coding tasks; can inspect, edit, and test autonomously
-model: opencode-go/muse-spark-1.3-contributor:high
+model: opencode-go/muse-ember-1.1:high
 tools: read, write, edit, bash, grep, find, ls
 ---
 

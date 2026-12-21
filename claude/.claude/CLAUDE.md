@@ -17,10 +17,10 @@ When asked to serve or preview an app, reuse its running dev server or start one
 
 When delegation is useful, use T3 `delegate_task` and choose the least expensive tier suited to the task. In order from strongest to default:
 
-1. Opus 5.5 medium: provider `claudeAgent`, model `claude-opus-5-5`, `target.options.effort: "medium"`. Hard, important work such as architecture, tricky bugs, security, billing, and data migrations.
-2. Opus 5.5 low: provider `claudeAgent`, model `claude-opus-5-5`, `target.options.effort: "low"`. Important work requiring thought with less complexity.
-3. Sonnet 5.5 medium: provider `claudeAgent`, model `claude-sonnet-5-5`, `target.options.effort: "medium"`. Work requiring more judgment than Muse without needing Opus.
-4. Muse Spark 1.3 high, the default: provider `pi`, model `opencode-go/muse-spark-1.3-contributor`, `target.options.thinking: "high"`. Basic implementation, clear tickets, mechanical changes, tests, docs, and follow-ups.
+1. Opus 5.6 medium: provider `claudeAgent`, model `claude-opus-5-6`, `target.options.effort: "medium"`. Hard, important work such as architecture, tricky bugs, security, billing, and data migrations.
+2. Opus 5.6 low: provider `claudeAgent`, model `claude-opus-5-6`, `target.options.effort: "low"`. Important work requiring thought with less complexity.
+3. Sonnet 5.6 medium: provider `claudeAgent`, model `claude-sonnet-5-6`, `target.options.effort: "medium"`. Work requiring more judgment than Muse without needing Opus.
+4. Muse Ember 1.1 high, the default: provider `pi`, model `opencode-go/muse-ember-1.1`, `target.options.thinking: "high"`. Basic implementation, clear tickets, mechanical changes, tests, docs, and follow-ups.
 
 - Set the model and effort or thinking explicitly for every delegation. Escalate only when the task needs it; never use xhigh for a subagent.
 - Keep UI and design work with the main agent.
