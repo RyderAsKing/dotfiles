@@ -64,7 +64,7 @@ stow -R claude
 
 The Pi package currently provides:
 
-- `modes.json` with Muse Spark 1.3 Contributor through OpenCode Go for all modes, in cycle order:
+- `modes.json` with Muse Ember 1.1 through OpenCode Go for all modes, in cycle order:
   - `economy`: medium thinking (blue).
   - `balance`: high thinking (pink).
   - `premium`: xhigh thinking (gold).
@@ -72,7 +72,7 @@ The Pi package currently provides:
 - `token-speed.ts` shows lightweight live TPS and TTFT readings in Pi's footer, colors TPS by speed, and uses provider output usage for the final reading when available.
 - `Ctrl+X` is a leader key: `Ctrl+X`, then `P` opens a searchable command palette; `Ctrl+X`, then `R` opens the session-resume picker; `Ctrl+X`, then `M` opens Pi's full model picker; `Ctrl+X`, then `T` cycles thinking levels.
 - `Ctrl+L` also opens Pi's model picker. `/economy`, `/balance`, and `/premium` switch modes directly.
-- An Explore subagent, invoked by Pi through the `subagent` tool, runs in an isolated process with Muse Spark 1.3 Contributor/low and read-only tools (`read`, `grep`, `find`, `ls`, and `bash`). It returns structured reconnaissance—file ranges, key code, architecture, and a recommended starting point—to the primary agent; subagent result footers also show TPS and TTFT alongside usage.
+- An Explore subagent, invoked by Pi through the `subagent` tool, runs in an isolated process with Muse Ember 1.1/low and read-only tools (`read`, `grep`, `find`, `ls`, and `bash`). It returns structured reconnaissance—file ranges, key code, architecture, and a recommended starting point—to the primary agent; subagent result footers also show TPS and TTFT alongside usage.
 - The `subagent` tool is optional for primary agents. Delegated agents are instructed to complete work themselves and leave further delegation to their parent.
 
 Use `Shift+Tab` or one of the direct mode commands. Modes set both the model and its configured thinking variant. You can still explicitly ask Pi to use the `explore` subagent when you want isolated read-only repository research.
@@ -83,7 +83,7 @@ Sessions stay in `~/.pi/agent/sessions`, a local directory. PiChamber resolves s
 
 Stowing `claude` links `CLAUDE.md`, `settings.json`, `agy/`, `hooks/`, `mcp/`, and each shared skill into `~/.claude`. `~/.claude/skills` is a real directory because Claude Code syncs account skills into `~/.claude/skills/synced`.
 
-Delegation goes through T3 Code's `delegate_task`. The global instructions default delegated implementation to Pi with Muse Spark 1.3 Contributor at high thinking, with Sonnet medium and Opus low/medium available for harder tasks. UI and design work stays with the main agent, and children do not start further subagents. Enable the corresponding providers in T3; Pi's CLI must be on `PATH` and authenticated with OpenCode Go.
+Delegation goes through T3 Code's `delegate_task`. The global instructions default delegated implementation to Pi with Muse Ember 1.1 at high thinking, with Sonnet medium and Opus low/medium available for harder tasks. UI and design work stays with the main agent, and children do not start further subagents. Enable the corresponding providers in T3; Pi's CLI must be on `PATH` and authenticated with OpenCode Go.
 
 Claude's built-in `Agent` tool remains blocked by settings and a hook. The old helpers in `mcp/pi-mcp.mjs` and `agy/agy-mcp.mjs` are retained as legacy files and are not needed for T3 delegation. Machine-local MCP registrations live in `~/.claude.json` and are not tracked.
 

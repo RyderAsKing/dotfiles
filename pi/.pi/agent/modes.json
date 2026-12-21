@@ -1,19 +1,19 @@
 {
   "economy": {
     "provider": "opencode-go",
-    "model": "muse-spark-1.3-contributor",
+    "model": "muse-ember-1.1",
     "thinkingLevel": "medium",
     "color": "#60A5FA"
   },
   "balance": {
     "provider": "opencode-go",
-    "model": "muse-spark-1.3-contributor",
+    "model": "muse-ember-1.1",
     "thinkingLevel": "high",
     "color": "#F472B6"
   },
   "premium": {
     "provider": "opencode-go",
-    "model": "muse-spark-1.3-contributor",
+    "model": "muse-ember-1.1",
     "thinkingLevel": "xhigh",
     "color": "#D8B365"
   }

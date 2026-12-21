@@ -54,10 +54,10 @@
   "enableArtifact": false,
   "effortLevel": "medium",
   "modelSettings": {
-    "claude-opus-5-5": {
+    "claude-opus-5-6": {
       "effortLevel": "medium"
     },
-    "claude-sonnet-5-5": {
+    "claude-sonnet-5-6": {
       "effortLevel": "medium"
     }
   },
