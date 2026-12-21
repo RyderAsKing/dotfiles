@@ -7,7 +7,7 @@ This repo stores personal config files in package-style directories.
 - `bash/` contains Bash dotfiles.
 - `tmux/` contains tmux dotfiles.
 - `zed/` contains Zed config files.
-- `opencode/` contains user-authored OpenCode config such as `opencode.json`, `tui.json`, skills, commands, and agents.
+- `opencode/` contains the OpenCode provider policy.
 - `pi/` contains Pi configuration, model modes, extensions, skills, prompts, and themes.
 
 For package directories, paths are mirrored from `$HOME` inside each package. Example:
@@ -15,7 +15,6 @@ For package directories, paths are mirrored from `$HOME` inside each package. Ex
 - `zed/.config/zed/settings.json` -> `~/.config/zed/settings.json`
 - `zed/.config/zed/keymap.json` -> `~/.config/zed/keymap.json`
 - `opencode/.config/opencode/opencode.json` -> `~/.config/opencode/opencode.json`
-- `opencode/.config/opencode/skills` -> `~/.config/opencode/skills`
 - `pi/.pi/agent` -> `~/.pi/agent`
 
 This keeps each tool grouped under its own folder and works well with GNU Stow or manual symlinking.
@@ -58,14 +57,7 @@ Use `Shift+Tab` or one of the direct mode commands. Modes set both the model and
 
 ## OpenCode
 
-The OpenCode package intentionally tracks only personal configuration and customizations:
-
-- `opencode.json`
-- `tui.json`
-- `themes/`
-- `skills/`
-- `commands/` when present
-- `agents/` when present
+The OpenCode package uses defaults and limits model selection to OpenCode Go and OpenAI in `opencode.json`.
 
 Local dependency and vendor files stay directly in `~/.config/opencode` and are not part of this repo:
 
